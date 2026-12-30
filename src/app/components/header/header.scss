@@ -1,0 +1,101 @@
+.header{
+    padding: 12px 16px;
+    background-color: #a49ee8;
+}
+
+.container{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    border: 5px solid transparent;
+    border-radius: 20px;
+
+    background-image: 
+    linear-gradient(#9ab3ed,#fff),
+    conic-gradient(
+      from var(--way),
+      #dfe2e6 0deg,
+      #144ca6 260deg, 
+      #00dfd8 295deg, 
+      #7928ca 325deg, 
+      #f673b4 350deg, 
+      #ef0707 358deg, 
+      #6b0101 360deg
+    );
+
+    background-origin: border-box;
+    background-clip: padding-box,border-box;
+    animation: borderWau 5s linear infinite;
+}
+
+@keyframes borderWau{
+  from {
+    --way: 0deg;
+  }
+  to {
+    --way: 360deg;
+  }
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    color: red;
+    margin-right: 5%;
+    margin-left: 1%;
+
+    .text_logo{
+        font-size: 18px;
+        padding-bottom: 20px;
+        font-weight: 900;
+        color: blue;
+        -webkit-text-stroke: 1px #909018;
+    }
+}
+
+.navigation-after{
+    display: none;
+}
+
+.navigation-before{
+    width: 50%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    .nav-b{
+        text-decoration: none;
+        color: #557ef7;
+        text-shadow:
+            2px 0px 0 #334bea, 
+            3px -1px 0 #2247ce, 
+            4px -1px 0 #2125a8, 
+            5px -2px 0 #1c2887,
+            6px -2px 0 #090764, 
+            10px -4px 4px rgb(0, 0, 0);     
+    }
+}
+
+.login{
+    margin-left: auto;
+    align-self: flex-start;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 40px 0 0;   
+    margin-top: 10px;
+    font-size: 16px;
+    color: #2e9440;
+    cursor: pointer;
+    .install{
+        width: 130px;
+        height: 20px;
+        background-color: #f0f0f3;
+        
+    }
+}
+
