@@ -1,8 +1,8 @@
 .main{
-    min-height: calc(100vh - 200px);
+    min-height: calc(100vh - 300px);
     width: 100%;
     background-image: url('/Soldier.jpg');
-    background-size: cover;
+    background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
 }

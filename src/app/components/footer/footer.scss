@@ -1,5 +1,99 @@
 .footer{
     width: 100%;
-    height: 100px;
-    background-color: blue;
+    height: 200px;
+    background-color: rgb(57, 57, 125);
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+    margin-left: 30px;
+    padding-top: 20px;
+
+    .footer-main{
+        width: 300px;
+        height: 100%;
+        line-height: 1.6;
+
+        .logo_icons{
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        }
+
+        .logo{
+        font-size: 60px;
+        color: rgb(189, 18, 18);;
+        transition: color 1.5s ease;
+        line-height: 0.9;
+        cursor: pointer;
+        -webkit-text-stroke: 2px black;
+            &:hover{
+                background: linear-gradient(
+                    180deg,
+                    #ffffff 0% 33.3%,
+                    #115be3 33.3% 66.6%,
+                    #d52b1e 66.6% 100%,
+                    );
+                background-clip: text;
+                color: transparent;
+                transform: scale(1.3);
+            }
+        }
+
+        .text_logo{
+            font-size: 18px;
+            font-weight: 900;
+            color: rgb(13, 13, 14);
+            transform: translateY(-14px);
+            transition: color 1.5s ease;
+            &:hover{
+                color: red;
+            }
+        }
+
+        .copyright{
+            color: #fff;
+            font-size: 12px;
+        } 
+        .icon{
+            display: flex;
+            gap: 60px;
+            margin-top: 10px;
+
+            img{
+                width: 24px;
+                height: 24px;
+                cursor: pointer;
+
+                &:hover{
+                transform: scale(1.3);
+                }
+            }
+
+        }
+    }
+    .footer_about{
+        line-height: 1.7;
+
+        .heading{
+            color: #979797;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .text-footer{
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+
+            &:hover{
+            color: red;
+            }
+        }
+    }
 }

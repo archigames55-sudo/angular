@@ -42,9 +42,24 @@
     justify-content: center;
     align-items: center;
     font-size: 60px;
-    color: red;
+    color: rgb(189, 18, 18);
+    transition: color 1.5s ease;
     margin-right: 5%;
     margin-left: 1%;
+    cursor: pointer;
+    -webkit-text-stroke: 2px black;
+    
+    &:hover{
+        background: linear-gradient(
+            180deg,
+            #ffffff 0% 33.3%,
+            #115be3 33.3% 66.6%,
+            #d52b1e 66.6% 100%,
+            );
+        background-clip: text;
+        color: transparent;
+        transform: scale(1.1);
+    }
 
     .text_logo{
         font-size: 18px;
@@ -75,7 +90,13 @@
             4px -1px 0 #2125a8, 
             5px -2px 0 #1c2887,
             6px -2px 0 #090764, 
-            10px -4px 4px rgb(0, 0, 0);     
+            10px -4px 4px rgb(0, 0, 0);
+        transition: color 1.5s ease;        
+    }
+    .nav-b:hover{
+        color: #ef0707;
+        transform: scale(1.1);
+
     }
 }
 
@@ -91,11 +112,16 @@
     font-size: 16px;
     color: #2e9440;
     cursor: pointer;
+    & > * {
+    transition: color 1.5s ease;
+        &:hover{
+        color: #ef0707;
+        }
+    }
     .install{
         width: 130px;
         height: 20px;
         background-color: #f0f0f3;
-        
     }
 }
 
